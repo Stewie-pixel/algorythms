@@ -1,0 +1,1019 @@
+[
+  {
+    "problem": "Two Sum",
+    "pattern": "Array, Hash Table",
+    "difficulty": "Easy",
+    "link": "two-sum",
+    "code": "0001",
+    "cpp": true,
+    "python": true,
+    "rust": true
+  },
+  {
+    "problem": "Add Two Numbers",
+    "pattern": "Linked List",
+    "difficulty": "Medium",
+    "link": "add-two-numbers",
+    "code": "0002",
+    "c": true,
+    "java": true
+  },
+  {
+    "problem": "Longest Substring Without Repeating Characters",
+    "pattern": "Hash Table, String, Sliding Window",
+    "difficulty": "Medium",
+    "link": "longest-substring-without-repeating-characters",
+    "code": "0003",
+    "c": true
+  },
+  {
+    "problem": "Median of Two Sorted Arrays",
+    "pattern": "Array, Binary Search, Divide and Conquer",
+    "difficulty": "Hard",
+    "link": "median-of-two-sorted-arrays",
+    "code": "0004",
+    "c": true
+  },
+  {
+    "problem": "Zigzag Conversion",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "zigzag-conversion",
+    "code": "0006",
+    "cpp": true,
+    "rust": true
+  },
+  {
+    "problem": "Reverse Integer",
+    "pattern": "Math",
+    "difficulty": "Medium",
+    "link": "reverse-integer",
+    "code": "0007",
+    "c": true
+  },
+  {
+    "problem": "Container With Most Water",
+    "pattern": "Array, Two Pointers, Greedy",
+    "difficulty": "Medium",
+    "link": "container-with-most-water",
+    "code": "0011",
+    "c": true
+  },
+  {
+    "problem": "Integer to Roman",
+    "pattern": "Hash Table, Math, String",
+    "difficulty": "Medium",
+    "link": "integer-to-roman",
+    "code": "0012",
+    "cpp": true
+  },
+  {
+    "problem": "3Sum",
+    "pattern": "Array, Two Pointers, Sorting",
+    "difficulty": "Medium",
+    "link": "3sum",
+    "code": "0015",
+    "c": true
+  },
+  {
+    "problem": "Remove Nth Node From End of List",
+    "pattern": "Linked List, Two Pointers",
+    "difficulty": "Medium",
+    "link": "remove-nth-node-from-end-of-list",
+    "code": "0019",
+    "c": true,
+    "java": true
+  },
+  {
+    "problem": "Valid Parentheses",
+    "pattern": "String, Stack",
+    "difficulty": "Easy",
+    "link": "valid-parentheses",
+    "code": "0020",
+    "c": true,
+    "python": true
+  },
+  {
+    "problem": "Merge Two Sorted Lists",
+    "pattern": "Linked List",
+    "difficulty": "Easy",
+    "link": "merge-two-sorted-lists",
+    "code": "0021",
+    "c": true,
+    "cpp": true
+  },
+  {
+    "problem": "Generate Parentheses",
+    "pattern": "String, Dynamic Programming, Backtracking",
+    "difficulty": "Medium",
+    "link": "generate-parentheses",
+    "code": "0022",
+    "c": true
+  },
+  {
+    "problem": "Merge k Sorted Lists",
+    "pattern": "Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort",
+    "difficulty": "Hard",
+    "link": "merge-k-sorted-lists",
+    "code": "0023",
+    "c": true
+  },
+  {
+    "problem": "Reverse Nodes in k-Group",
+    "pattern": "Linked List, Recursion",
+    "difficulty": "Hard",
+    "link": "reverse-nodes-in-k-group",
+    "code": "0025",
+    "c": true
+  },
+  {
+    "problem": "Search Insert Position",
+    "pattern": "Array, Binary Search",
+    "difficulty": "Easy",
+    "link": "search-insert-position",
+    "code": "0035",
+    "python": true
+  },
+  {
+    "problem": "Valid Sudoku",
+    "pattern": "Array, Hash Table, Matrix",
+    "difficulty": "Medium",
+    "link": "valid-sudoku",
+    "code": "0036",
+    "c": true
+  },
+  {
+    "problem": "Combination Sum",
+    "pattern": "Array, Backtracking",
+    "difficulty": "Medium",
+    "link": "combination-sum",
+    "code": "0039",
+    "c": true
+  },
+  {
+    "problem": "Combination Sum II",
+    "pattern": "Array, Backtracking",
+    "difficulty": "Medium",
+    "link": "combination-sum-ii",
+    "code": "0040",
+    "c": true
+  },
+  {
+    "problem": "Permutations II",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "permutations-ii",
+    "code": "0047",
+    "cpp": true
+  },
+  {
+    "problem": "Combinations",
+    "pattern": "Backtracking",
+    "difficulty": "Medium",
+    "link": "combinations",
+    "code": "0077",
+    "cpp": true
+  },
+  {
+    "problem": "Restore IP Addresses",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "restore-ip-addresses",
+    "code": "0093",
+    "cpp": true
+  },
+  {
+    "problem": "Binary Tree Inorder Traversal",
+    "pattern": "Stack, Tree, Depth-First Search, Binary Tree",
+    "difficulty": "Easy",
+    "link": "binary-tree-inorder-traversal",
+    "code": "0094",
+    "rust": true
+  },
+  {
+    "problem": "Pascal's Triangle",
+    "pattern": "Array, Dynamic Programming",
+    "difficulty": "Easy",
+    "link": "pascals-triangle",
+    "code": "0118",
+    "python": true
+  },
+  {
+    "problem": "Longest Consecutive Sequence",
+    "pattern": "Array, Hash Table, Union-Find",
+    "difficulty": "Medium",
+    "link": "longest-consecutive-sequence",
+    "code": "0128",
+    "cpp": true
+  },
+  {
+    "problem": "Copy List with Random Pointer",
+    "pattern": "Hash Table, Linked List",
+    "difficulty": "Medium",
+    "link": "copy-list-with-random-pointer",
+    "code": "0138",
+    "java": true
+  },
+  {
+    "problem": "Linked List Cycle",
+    "pattern": "Hash Table, Linked List, Two Pointers",
+    "difficulty": "Easy",
+    "link": "linked-list-cycle",
+    "code": "0141",
+    "java": true
+  },
+  {
+    "problem": "Reorder List",
+    "pattern": "Linked List, Two Pointers, Stack, Recursion",
+    "difficulty": "Medium",
+    "link": "reorder-list",
+    "code": "0143",
+    "java": true
+  },
+  {
+    "problem": "Reverse Linked List",
+    "pattern": "Linked List, Recursion",
+    "difficulty": "Easy",
+    "link": "reverse-linked-list",
+    "code": "0206",
+    "java": true
+  },
+  {
+    "problem": "Shortest Palindrome",
+    "pattern": "String",
+    "difficulty": "Hard",
+    "link": "shortest-palindrome",
+    "code": "0214",
+    "cpp": true
+  },
+  {
+    "problem": "Contains Duplicate II",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "contains-duplicate-ii",
+    "code": "0219",
+    "cpp": true
+  },
+  {
+    "problem": "Find the Duplicate Number",
+    "pattern": "Array, Two Pointers, Binary Search, Bit Manipulation",
+    "difficulty": "Medium",
+    "link": "find-the-duplicate-number",
+    "code": "0287",
+    "java": true
+  },
+  {
+    "problem": "Reconstruct Itinerary",
+    "pattern": "Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit",
+    "difficulty": "Hard",
+    "link": "reconstruct-itinerary",
+    "code": "0332",
+    "cpp": true
+  },
+  {
+    "problem": "Decode String",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "decode-string",
+    "code": "0394",
+    "cpp": true
+  },
+  {
+    "problem": "Longest Repeating Character Replacement",
+    "pattern": "Hash Table",
+    "difficulty": "Medium",
+    "link": "longest-repeating-character-replacement",
+    "code": "0424",
+    "cpp": true
+  },
+  {
+    "problem": "Island Perimeter",
+    "pattern": "Array, Depth-First Search, Breadth-First Search, Matrix",
+    "difficulty": "Easy",
+    "link": "island-perimeter",
+    "code": "0463",
+    "cpp": true
+  },
+  {
+    "problem": "Find K Closest Elements",
+    "pattern": "Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)",
+    "difficulty": "Medium",
+    "link": "find-k-closest-elements",
+    "code": "0658",
+    "java": true
+  },
+  {
+    "problem": "Find Pivot Index",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "find-pivot-index",
+    "code": "0724",
+    "cpp": true
+  },
+  {
+    "problem": "Network Delay Time",
+    "pattern": "Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path",
+    "difficulty": "Medium",
+    "link": "network-delay-time",
+    "code": "0743",
+    "cpp": true
+  },
+  {
+    "problem": "All Paths From Source to Target",
+    "pattern": "Backtracking, Depth-First Search, Breadth-First Search, Graph Theory",
+    "difficulty": "Medium",
+    "link": "all-paths-from-source-to-target",
+    "code": "0797",
+    "cpp": true
+  },
+  {
+    "problem": "Bus Routes",
+    "pattern": "Array, Hash Table, Breadth-First Search",
+    "difficulty": "Hard",
+    "link": "bus-routes",
+    "code": "0815",
+    "cpp": true
+  },
+  {
+    "problem": "Guess the Word",
+    "pattern": "Array, Math, String, Interactive, Game Theory",
+    "difficulty": "Hard",
+    "link": "guess-the-word",
+    "code": "0843",
+    "cpp": true,
+    "csharp": true,
+    "go": true,
+    "ruby": true,
+    "kotlin": true
+  },
+  {
+    "problem": "Largest Component Size by Common Factor",
+    "pattern": "Array, Hash Table, Math, Union-Find, Number Theory",
+    "difficulty": "Hard",
+    "link": "largest-component-size-by-common-factor",
+    "code": "0952",
+    "cpp": true
+  },
+  {
+    "problem": "Shortest Path with Alternating Colors",
+    "pattern": "Breadth-First Search, Graph Theory",
+    "difficulty": "Medium",
+    "link": "shortest-path-with-alternating-colors",
+    "code": "1129",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Number of Balloons",
+    "pattern": "Hash Table, String, Counting",
+    "difficulty": "Easy",
+    "link": "maximum-number-of-balloons",
+    "code": "1189",
+    "cpp": true
+  },
+  {
+    "problem": "Remove Covered Intervals",
+    "pattern": "Array, Sorting",
+    "difficulty": "Medium",
+    "link": "remove-covered-intervals",
+    "code": "1288",
+    "cpp": true
+  },
+  {
+    "problem": "Number of Paths with Max Score",
+    "pattern": "Array, Dynamic Programming, Matrix",
+    "difficulty": "Hard",
+    "link": "number-of-paths-with-max-score",
+    "code": "1301",
+    "cpp": true
+  },
+  {
+    "problem": "Get Watched Videos by Your Friends",
+    "pattern": "Array, Hash Table, Breadth-First Search, Graph Theory, Sorting",
+    "difficulty": "Medium",
+    "link": "get-watched-videos-by-your-friends",
+    "code": "1311",
+    "cpp": true
+  },
+  {
+    "problem": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+    "pattern": "Dynamic Programming, Graph Theory, Shortest Path",
+    "difficulty": "Medium",
+    "link": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+    "code": "1334",
+    "cpp": true
+  },
+  {
+    "problem": "Angle Between Hands of a Clock",
+    "pattern": "Math",
+    "difficulty": "Medium",
+    "link": "angle-between-hands-of-a-clock",
+    "code": "1344",
+    "cpp": true
+  },
+  {
+    "problem": "Number of Substrings Containing All Three Characters",
+    "pattern": "Hash Table",
+    "difficulty": "Medium",
+    "link": "number-of-substrings-containing-all-three-characters",
+    "code": "1358",
+    "cpp": true
+  },
+  {
+    "problem": "Longest Happy Prefix",
+    "pattern": "String",
+    "difficulty": "Hard",
+    "link": "longest-happy-prefix",
+    "code": "1392",
+    "cpp": true
+  },
+  {
+    "problem": "The k-th Lexicographical String of All Happy Strings of Length n",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+    "code": "1415",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Number of Vowels in a Substring of Given Length",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "maximum-number-of-vowels-in-a-substring-of-given-length",
+    "code": "1456",
+    "cpp": true
+  },
+  {
+    "problem": "Longest Subarray of 1's After Deleting One Element",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "longest-subarray-of-1s-after-deleting-one-element",
+    "code": "1493",
+    "cpp": true
+  },
+  {
+    "problem": "Find Kth Bit in Nth Binary String",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "find-kth-bit-in-nth-binary-string",
+    "code": "1545",
+    "cpp": true
+  },
+  {
+    "problem": "Minimum Number of Vertices to Reach All Nodes",
+    "pattern": "Graph Theory",
+    "difficulty": "Medium",
+    "link": "minimum-number-of-vertices-to-reach-all-nodes",
+    "code": "1557",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Length of Subarray With Positive Product",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "maximum-length-of-subarray-with-positive-product",
+    "code": "1567",
+    "cpp": true
+  },
+  {
+    "problem": "Determine if Two Strings Are Close",
+    "pattern": "Hash Table",
+    "difficulty": "Medium",
+    "link": "determine-if-two-strings-are-close",
+    "code": "1657",
+    "cpp": true,
+    "python": true,
+    "rust": true
+  },
+  {
+    "problem": "Find the Highest Altitude",
+    "pattern": "Array, Prefix Sum",
+    "difficulty": "Easy",
+    "link": "find-the-highest-altitude",
+    "code": "1732",
+    "cpp": true
+  },
+  {
+    "problem": "Map of Highest Peak",
+    "pattern": "Array, Breadth-First Search, Matrix",
+    "difficulty": "Medium",
+    "link": "map-of-highest-peak",
+    "code": "1765",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Ice Cream Bars",
+    "pattern": "Array, Greedy, Sorting, Counting Sort",
+    "difficulty": "Medium",
+    "link": "maximum-ice-cream-bars",
+    "code": "1833",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Building Height",
+    "pattern": "Array, Math, Sorting",
+    "difficulty": "Hard",
+    "link": "maximum-building-height",
+    "code": "1840",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Element After Decreasing and Rearranging",
+    "pattern": "Array, Greedy, Sorting",
+    "difficulty": "Medium",
+    "link": "maximum-element-after-decreasing-and-rearranging",
+    "code": "1846",
+    "cpp": true
+  },
+  {
+    "problem": "Number of Strings That Appear as Substrings in Word",
+    "pattern": "Array, String",
+    "difficulty": "Easy",
+    "link": "number-of-strings-that-appear-as-substrings-in-word",
+    "code": "1967",
+    "cpp": true
+  },
+  {
+    "problem": "Find if Path Exists in Graph",
+    "pattern": "Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",
+    "difficulty": "Easy",
+    "link": "find-if-path-exists-in-graph",
+    "code": "1971",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Path Quality of a Graph",
+    "pattern": "Array, Backtracking, Graph Theory",
+    "difficulty": "Hard",
+    "link": "maximum-path-quality-of-a-graph",
+    "code": "2065",
+    "cpp": true
+  },
+  {
+    "problem": "Process Restricted Friend Requests",
+    "pattern": "Union-Find, Graph Theory",
+    "difficulty": "Hard",
+    "link": "process-restricted-friend-requests",
+    "code": "2076",
+    "cpp": true
+  },
+  {
+    "problem": "Delete the Middle Node of a Linked List",
+    "pattern": "Linked List, Two Pointers",
+    "difficulty": "Medium",
+    "link": "delete-the-middle-node-of-a-linked-list",
+    "code": "2095",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Twin Sum of a Linked List",
+    "pattern": "Linked List, Two Pointers, Stack",
+    "difficulty": "Medium",
+    "link": "maximum-twin-sum-of-a-linked-list",
+    "code": "2130",
+    "cpp": true,
+    "java": true
+  },
+  {
+    "problem": "Minimum Cost of Buying Candies With Discount",
+    "pattern": "Array, Greedy, Sorting",
+    "difficulty": "Easy",
+    "link": "minimum-cost-of-buying-candies-with-discount",
+    "code": "2144",
+    "cpp": true,
+    "python": true
+  },
+  {
+    "problem": "Partition Array According to Given Pivot",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "partition-array-according-to-given-pivot",
+    "code": "2161",
+    "cpp": true,
+    "java": true
+  },
+  {
+    "problem": "Create Binary Tree From Descriptions",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "create-binary-tree-from-descriptions",
+    "code": "2196",
+    "cpp": true
+  },
+  {
+    "problem": "Minimum Weighted Subgraph With the Required Paths",
+    "pattern": "Graph Theory, Heap (Priority Queue), Shortest Path",
+    "difficulty": "Hard",
+    "link": "minimum-weighted-subgraph-with-the-required-paths",
+    "code": "2203",
+    "cpp": true
+  },
+  {
+    "problem": "Sum of Scores of Built Strings",
+    "pattern": "String",
+    "difficulty": "Hard",
+    "link": "sum-of-scores-of-built-strings",
+    "code": "2223",
+    "cpp": true
+  },
+  {
+    "problem": "Intersection of Multiple Arrays",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "intersection-of-multiple-arrays",
+    "code": "2248"
+  },
+  {
+    "problem": "Equal Row and Column Pairs",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "equal-row-and-column-pairs",
+    "code": "2352",
+    "cpp": true
+  },
+  {
+    "problem": "Removing Stars From a String",
+    "pattern": "String",
+    "difficulty": "Medium",
+    "link": "removing-stars-from-a-string",
+    "code": "2390",
+    "cpp": true
+  },
+  {
+    "problem": "Minimum Score of a Path Between Two Cities",
+    "pattern": "Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",
+    "difficulty": "Medium",
+    "link": "minimum-score-of-a-path-between-two-cities",
+    "code": "2492",
+    "cpp": true
+  },
+  {
+    "problem": "Add Edges to Make Degrees of All Nodes Even",
+    "pattern": "Hash Table, Graph Theory",
+    "difficulty": "Hard",
+    "link": "add-edges-to-make-degrees-of-all-nodes-even",
+    "code": "2508",
+    "cpp": true
+  },
+  {
+    "problem": "Left and Right Sum Differences",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "left-and-right-sum-differences",
+    "code": "2574",
+    "cpp": true
+  },
+  {
+    "problem": "Debounce",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "debounce",
+    "code": "2627",
+    "javascript": true,
+    "typescript": true
+  },
+  {
+    "problem": "Design Graph With Shortest Path Calculator",
+    "pattern": "Graph Theory, Design, Heap (Priority Queue), Shortest Path",
+    "difficulty": "Hard",
+    "link": "design-graph-with-shortest-path-calculator",
+    "code": "2642",
+    "cpp": true
+  },
+  {
+    "problem": "Count the Number of Complete Components",
+    "pattern": "Depth-First Search, Breadth-First Search, Union-Find, Graph Theory",
+    "difficulty": "Medium",
+    "link": "count-the-number-of-complete-components",
+    "code": "2685",
+    "cpp": true
+  },
+  {
+    "problem": "Add Two Promises",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "add-two-promises",
+    "code": "2723",
+    "javascript": true,
+    "typescript": true
+  },
+  {
+    "problem": "Find the Safest Path in a Grid",
+    "pattern": "Array, Binary Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix",
+    "difficulty": "Medium",
+    "link": "find-the-safest-path-in-a-grid",
+    "code": "2812",
+    "cpp": true
+  },
+  {
+    "problem": "Find the Maximum Number of Elements in Subset",
+    "pattern": "Array, Hash Table, Enumeration",
+    "difficulty": "Medium",
+    "link": "find-the-maximum-number-of-elements-in-subset",
+    "code": "3020",
+    "cpp": true
+  },
+  {
+    "problem": "Find a Safe Walk Through a Grid",
+    "pattern": "Array, Breadth-First Search, Graph Theory, Heap (Priority Queue), Matrix, Shortest Path",
+    "difficulty": "Medium",
+    "link": "find-a-safe-walk-through-a-grid",
+    "code": "3286",
+    "cpp": true
+  },
+  {
+    "problem": "Minimum Operations to Make Array Sum Divisible by K",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "minimum-operations-to-make-array-sum-divisible-by-k",
+    "code": "3512",
+    "cpp": true
+  },
+  {
+    "problem": "Number of Ways to Assign Edge Weights I",
+    "pattern": "Math",
+    "difficulty": "Medium",
+    "link": "number-of-ways-to-assign-edge-weights-i",
+    "code": "3558",
+    "python": true
+  },
+  {
+    "problem": "Number of Ways to Assign Edge Weights II",
+    "pattern": "Array",
+    "difficulty": "Hard",
+    "link": "number-of-ways-to-assign-edge-weights-ii",
+    "code": "3559",
+    "python": true
+  },
+  {
+    "problem": "Process String with Special Operations I",
+    "pattern": "String, Simulation",
+    "difficulty": "Medium",
+    "link": "process-string-with-special-operations-i",
+    "code": "3612",
+    "cpp": true
+  },
+  {
+    "problem": "Process String with Special Operations II",
+    "pattern": "String, Simulation",
+    "difficulty": "Hard",
+    "link": "process-string-with-special-operations-ii",
+    "code": "3614",
+    "cpp": true
+  },
+  {
+    "problem": "Network Recovery Pathways",
+    "pattern": "Array, Binary Search, Dynamic Programming, Graph Theory, Topological Sort, Heap (Priority Queue), Shortest Path",
+    "difficulty": "Hard",
+    "link": "network-recovery-pathways",
+    "code": "3620",
+    "cpp": true
+  },
+  {
+    "problem": "Earliest Finish Time for Land and Water Rides I",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "earliest-finish-time-for-land-and-water-rides-i",
+    "code": "3633",
+    "cpp": true
+  },
+  {
+    "problem": "Earliest Finish Time for Land and Water Rides II",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "earliest-finish-time-for-land-and-water-rides-ii",
+    "code": "3635",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Total Subarray Value I",
+    "pattern": "Array",
+    "difficulty": "Medium",
+    "link": "maximum-total-subarray-value-i",
+    "code": "3689",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Total Subarray Value II",
+    "pattern": "Array",
+    "difficulty": "Hard",
+    "link": "maximum-total-subarray-value-ii",
+    "code": "3691",
+    "cpp": true
+  },
+  {
+    "problem": "Number of ZigZag Arrays I",
+    "pattern": "Dynamic Programming, Prefix Sum",
+    "difficulty": "Hard",
+    "link": "number-of-zigzag-arrays-i",
+    "code": "3699",
+    "cpp": true
+  },
+  {
+    "problem": "Number of ZigZag Arrays II",
+    "pattern": "Math, Dynamic Programming",
+    "difficulty": "Hard",
+    "link": "number-of-zigzag-arrays-ii",
+    "code": "3700",
+    "cpp": true
+  },
+  {
+    "problem": "Count Subarrays With Majority Element I",
+    "pattern": "Array, Hash Table, Divide and Conquer, Segment Tree, Merge Sort, Counting, Prefix Sum",
+    "difficulty": "Medium",
+    "link": "count-subarrays-with-majority-element-i",
+    "code": "3737",
+    "cpp": true
+  },
+  {
+    "problem": "Count Subarrays With Majority Element II",
+    "pattern": "Array, Hash Table, Divide and Conquer, Segment Tree, Merge Sort, Prefix Sum",
+    "difficulty": "Hard",
+    "link": "count-subarrays-with-majority-element-ii",
+    "code": "3739",
+    "cpp": true
+  },
+  {
+    "problem": "Total Waviness of Numbers in Range I",
+    "pattern": "Math",
+    "difficulty": "Medium",
+    "link": "total-waviness-of-numbers-in-range-i",
+    "code": "3751",
+    "cpp": true
+  },
+  {
+    "problem": "Total Waviness of Numbers in Range II",
+    "pattern": "Math",
+    "difficulty": "Hard",
+    "link": "total-waviness-of-numbers-in-range-ii",
+    "code": "3753",
+    "cpp": true
+  },
+  {
+    "problem": "Concatenate Non-Zero Digits and Multiply by Sum I",
+    "pattern": "Math",
+    "difficulty": "Easy",
+    "link": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+    "code": "3754",
+    "cpp": true
+  },
+  {
+    "problem": "Concatenate Non-Zero Digits and Multiply by Sum II",
+    "pattern": "Math, String, Prefix Sum",
+    "difficulty": "Medium",
+    "link": "concatenate-non-zero-digits-and-multiply-by-sum-ii",
+    "code": "3756",
+    "cpp": true
+  },
+  {
+    "problem": "Weighted Word Mapping",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "weighted-word-mapping",
+    "code": "3838",
+    "cpp": true
+  },
+  {
+    "problem": "Find the Degree of Each Vertex",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "find-the-degree-of-each-vertex",
+    "code": "3898",
+    "cpp": true
+  },
+  {
+    "problem": "Concatenate Array With Reverse",
+    "pattern": "Array",
+    "difficulty": "Easy",
+    "link": "concatenate-array-with-reverse",
+    "code": "3925",
+    "cpp": true
+  },
+  {
+    "problem": "Limit Occurrences in Sorted Array",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "limit-occurrences-in-sorted-array",
+    "code": "3940",
+    "cpp": true
+  },
+  {
+    "problem": "Exactly One Consecutive Set Bits Pair",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "exactly-one-consecutive-set-bits-pair",
+    "code": "3950",
+    "cpp": true
+  },
+  {
+    "problem": "Minimum Energy to Maintain Brightness",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "minimum-energy-to-maintain-brightness",
+    "code": "3951",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Total Value of Covered Indices",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "maximum-total-value-of-covered-indices",
+    "code": "3952",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Score with Co-Prime Element",
+    "pattern": "Contest",
+    "difficulty": "Hard",
+    "link": "maximum-score-with-co-prime-element",
+    "code": "3953",
+    "cpp": true
+  },
+  {
+    "problem": "Sum of Compatible Numbers in Range I",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "sum-of-compatible-numbers-in-range-i",
+    "code": "3954",
+    "cpp": true
+  },
+  {
+    "problem": "Valid Binary Strings With Cost Limit",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "valid-binary-strings-with-cost-limit",
+    "code": "3955",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Sum of M Non-Overlapping Subarrays I",
+    "pattern": "Contest",
+    "difficulty": "Hard",
+    "link": "maximum-sum-of-m-non-overlapping-subarrays-i",
+    "code": "3956",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Sum of M Non-Overlapping Subarrays II",
+    "pattern": "Contest",
+    "difficulty": "Hard",
+    "link": "maximum-sum-of-m-non-overlapping-subarrays-ii",
+    "code": "3957",
+    "cpp": true
+  },
+  {
+    "problem": "Check Good Integer",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "check-good-integer",
+    "code": "3959",
+    "cpp": true
+  },
+  {
+    "problem": "Frequency Balance Subarray",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "frequency-balance-subarray",
+    "code": "3960",
+    "cpp": true
+  },
+  {
+    "problem": "Maximize Sum of Device Ratings",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "maximize-sum-of-device-ratings",
+    "code": "3961",
+    "cpp": true
+  },
+  {
+    "problem": "Sum of Integers with Maximum Digit Range",
+    "pattern": "Contest",
+    "difficulty": "Easy",
+    "link": "sum-of-integers-with-maximum-digit-range",
+    "code": "3982",
+    "cpp": true
+  },
+  {
+    "problem": "Subsequence After One Replacement",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "subsequence-after-one-replacement",
+    "code": "3983",
+    "cpp": true
+  },
+  {
+    "problem": "Divisible Game",
+    "pattern": "Contest",
+    "difficulty": "Medium",
+    "link": "divisible-game",
+    "code": "3984",
+    "cpp": true
+  },
+  {
+    "problem": "Palindromic Subarray Sum",
+    "pattern": "Contest",
+    "difficulty": "Hard",
+    "link": "palindromic-subarray-sum",
+    "code": "3985",
+    "cpp": true
+  }
+]

@@ -1,0 +1,42 @@
+name: 'Issue Opened Labeler'
+
+on:
+    issues:
+        types:
+            - 'opened'
+
+jobs:
+    label-issue:
+        runs-on: 'ubuntu-latest'
+        if: |-
+            ${{ github.repository == 'Stewie-pixel/claude-with-leetcode' }}
+        steps:
+            - name: 'Generate GitHub App Token'
+              id: app-token
+              uses: actions/create-github-app-token@v1
+              with:
+                  app-id: ${{ secrets.APP_ID }}
+                  private-key: ${{ secrets.PRIVATE_KEY }}
+
+            - name: 'Add need-triage label'
+              uses: 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
+              with:
+                  github-token: '${{ steps.app-token.outputs.token }}'
+                  script: |-
+                      const { data: issue } = await github.rest.issues.get({
+                        owner: context.repo.owner,
+                        repo: context.repo.repo,
+                        issue_number: context.issue.number,
+                      });
+
+                      const hasLabel = issue.labels.some(l => l.name === 'status/need-triage');
+                      if (!hasLabel) {
+                        await github.rest.issues.addLabels({
+                          owner: context.repo.owner,
+                          repo: context.repo.repo,
+                          issue_number: context.issue.number,
+                          labels: ['status/need-triage']
+                        });
+                      } else {
+                        core.info('Issue already has status/need-triage label. Skipping.');
+                      }

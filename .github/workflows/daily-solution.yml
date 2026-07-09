@@ -1,0 +1,23 @@
+name: Daily LeetCode Solution
+on:
+    workflow_dispatch:
+    schedule:
+        - cron: '30 17 * * *'
+permissions:
+    contents: read
+    issues: write
+jobs:
+    daily-solution:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+
+            - name: Create issues for new solutions
+              env:
+                  GH_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+              run: |
+                  chmod +x scripts/create-daily-issues.sh
+                  ./scripts/create-daily-issues.sh
